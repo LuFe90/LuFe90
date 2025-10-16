@@ -1,6 +1,4 @@
-# Sejam Bem Vindos, 
-# Eu sou o Luiz Felipe
-
+# Luiz Felipe
 **DBA SQL Server | Analista de Sistemas | Especialista em ERP Linx / LinxPOS**  
 💡 Apaixonado por **banco de dados, integrações, automações e relatórios inteligentes.**
 
